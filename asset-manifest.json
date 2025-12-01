@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/santelapp/static/css/main.1152ae10.css",
+    "main.js": "/santelapp/static/js/main.38187318.js",
+    "static/js/453.dc36629f.chunk.js": "/santelapp/static/js/453.dc36629f.chunk.js",
+    "static/media/ordonnance.png": "/santelapp/static/media/ordonnance.a398702a387a0b533cb3.png",
+    "index.html": "/santelapp/index.html",
+    "main.1152ae10.css.map": "/santelapp/static/css/main.1152ae10.css.map",
+    "main.38187318.js.map": "/santelapp/static/js/main.38187318.js.map",
+    "453.dc36629f.chunk.js.map": "/santelapp/static/js/453.dc36629f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1152ae10.css",
+    "static/js/main.38187318.js"
+  ]
+}
