@@ -1,0 +1,216 @@
+/* App.css */
+
+/* Global app container */
+.app-container {
+  display: flex;
+  height: 100vh;
+  background-color: #fff7ed; /* orange-50 equivalent */
+  font-family: Arial, sans-serif;
+}
+
+/* Main content area */
+.main-content {
+  flex: 1;
+  padding: 24px;
+  overflow: auto;
+  display: flex;
+  gap: 24px;
+}
+
+/* Left Column */
+.left-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Orders Section */
+.orders-section {
+  background: linear-gradient(to bottom right, #ebf8ff, #ffffff); /* blue-50 to white */
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.orders-header h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f2937; /* gray-800 */
+}
+
+.orders-header span {
+  color: #6b7280; /* gray-500 */
+}
+
+/* Search & Filter */
+.search-filter {
+  display: flex;
+  gap: 16px;
+}
+
+.search-box {
+  flex: 1;
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px 16px 12px 40px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb; /* gray-200 */
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af; /* gray-400 */
+}
+
+.filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  background: #f9fafb; /* gray-50 */
+}
+
+/* Medicine List */
+.medicine-list {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  flex: 1;
+  overflow-y: auto;
+}
+
+.medicine-list h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+.no-medicines {
+  text-align: center;
+  padding: 32px 0;
+  color: #9ca3af;
+}
+
+.no-medicines svg {
+  width: 48px;
+  height: 48px;
+  opacity: 0.5;
+  margin-bottom: 8px;
+}
+
+/* Right Column */
+.right-column {
+  width: 384px; /* 96 * 4 px */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  height: 100%;
+}
+
+/* Prescriptions */
+.prescriptions {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.prescriptions h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+.prescriptions-list {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  flex: 1;
+}
+
+/* Cart Section */
+.cart-section {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.cart-header h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.cart-total {
+  background: #06b6d4; /* cyan-400 */
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.send-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 16px;
+  background: #2563eb; /* blue-600 */
+  color: #ffffff;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+.send-btn:hover {
+  background: #1d4ed8; /* blue-700 */
+}
